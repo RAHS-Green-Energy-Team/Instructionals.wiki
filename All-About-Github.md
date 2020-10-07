@@ -1,3 +1,5 @@
+This information comes curtesy of the RAHS Robotics team. For this reason, the examples are given in the contest of programming a robot. The information can still be applicable to us, and is extremely pertinent to 'real-world' programming.
+
 ### What is Git?
 Git is a tool used by programmers for version control purposes. It allows us to track changes we have made over time and make sure that with each new version of code we are improving on our project rather than introducing new bugs (as much as possible).
 
